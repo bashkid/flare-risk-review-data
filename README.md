@@ -22,6 +22,7 @@ Exclusion reasons: E1 disease or topic out of scope; E2 no flare, relapse or act
 
 ## Files
 - `included_studies.csv`: the 123 included studies (61 prediction, 46 monitoring, 16 data acquisition) with year, disease, data source, title, venue, DOI and source database. `cited_in_paper` marks the 71 studies cited in the paper: the 32 prediction studies that report both the sample size and a result (Table 3 of the paper), the monitoring and data-acquisition studies from 2024 to 2026, and the studies discussed in the text or plotted in the figures. The other 52 are listed here only. `n_reported` and `result_reported` give the sample size and headline result (NR = not reported); `value_source` says whether they come from the abstract or, for five studies, the full text.
+- `study_summaries.md` and `study_summaries.csv`: a short summary of each of the 123 included studies (aim, data and cohort, method, main finding), written in our own words from the title and abstract, with the fields of `included_studies.csv`. Eleven studies had no abstract in the export; their summaries are limited to the title.
 - `screening/screening_decisions.csv`: one row per screened record with the decision and reason code.
 - `screening/duplicates_removed.csv`: the 130 duplicates and the record each was merged into.
 
