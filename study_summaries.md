@@ -1,6 +1,6 @@
 # Per-study summaries
 
-Summaries of the 123 primary studies included in the review *A Comparative Analysis of Data, Models, and Validation in Personalised Flare-Risk Prediction*. Each summary is written in our own words from the title and abstract of the study; 11 studies had no abstract in the database export, and their summaries are limited to the title. The fields come from `included_studies.csv`; `n` and `Result` are the sample size and headline result (NR = not reported), and `Source` says whether they come from the abstract or the full text. The same content is in `study_summaries.csv`.
+Summaries of the 123 primary studies included in the review *A Comparative Analysis of Data, Models, and Validation in Personalised Flare-Risk Prediction*. Each summary is written in our own words from the title and abstract of the study; 11 studies had no abstract in the database export: one (R0987) is summarised from its full text, and the other ten are limited to the title. The fields come from `included_studies.csv`; `n` and `Result` are the sample size and headline result (NR = not reported), and `Source` says whether they come from the abstract or the full text. The same content is in `study_summaries.csv`.
 
 Diseases: AD atopic dermatitis, AIHA autoimmune haemolytic anaemia, axSpA axial spondyloarthritis, CD Crohn disease, GCA giant cell arteritis, IBD inflammatory bowel disease, IgAV IgA vasculitis, JIA juvenile idiopathic arthritis, LN lupus nephritis, PsA psoriatic arthritis, RA rheumatoid arthritis, SLE systemic lupus erythematosus, UC ulcerative colitis. Data: CR clinical record, SR self-report, W wearable; "model" marks a simulation study without patient data.
 
@@ -218,7 +218,7 @@ Retrospective Medicaid claims study of 8,083 patients with systemic lupus erythe
 
 ### 31. Serological Biomarker-Based Machine Learning Models for Predicting the Relapse of Ulcerative Colitis
 
-`R0609` · 2023 · IBD · data: CR · n: NR · result: AUC 0.889 · cited in paper: yes  
+`R0609` · 2023 · IBD · data: CR · n: 292 · result: AUC 0.889 · cited in paper: yes  
 Journal of Inflammation Research · [10.2147/jir.s423086](https://doi.org/10.2147/jir.s423086)
 
 Cohort of 292 ulcerative colitis patients with serological markers at hospital discharge, comparing four machine-learning models to predict relapse. Random forest performed best, with a test AUC of 0.889; age, haemoglobin, white cell count and platelet distribution width were most influential.
@@ -260,7 +260,7 @@ Study of 108 axial spondyloarthritis patients in remission tapering TNF inhibito
 
 ### 37. Predicting Flare in Patients With Rheumatoid Arthritis in Biologic Induced Remission, on Tapering, and on Stable Therapy
 
-`R0750` · 2024 · RA · data: CR · n: 123 · result: NR · cited in paper: no  
+`R0750` · 2024 · RA · data: CR · n: 123 · result: AUROC 0.890; 0.899 · cited in paper: yes  
 Acr Open Rheumatology · [10.1002/acr2.11656](https://doi.org/10.1002/acr2.11656)
 
 Study of 123 rheumatoid arthritis patients in stable biologic-induced remission, 63 of whom chose tapering. Flare was more common with tapering (37% vs 20%). Lower regulatory T cells and higher inflammation markers predicted flare on tapering (AUROC 0.890), and pain and ultrasound inflammation predicted flare on stable therapy (AUROC 0.899).
@@ -326,7 +326,7 @@ Population cohort of 597 psoriasis patients in remission on biologics (534 deriv
 `R0987` · 2025 · IBD · data: W, SR · n: 309 · result: AUC 0.96-0.99 · source: full text (n and result); otherwise abstract · cited in paper: yes  
 Gastroenterology · [10.1053/j.gastro.2024.12.024](https://doi.org/10.1053/j.gastro.2024.12.024)
 
-Study of physiological data from wearable devices to identify and predict flares in inflammatory bowel disease. No abstract was available in the database export, so this summary is limited to the title.
+IBD Forecast Study of 309 people with Crohn disease or ulcerative colitis across the United States, who wore Apple Watch, Fitbit or Oura devices and reported daily symptoms, with CRP, ESR and calprotectin from routine care. Heart-rate variability, heart rate and steps differed between flare and remission, and models flagged flares up to 49 days ahead with AUCs of 0.96 to 0.99. Summarised from the full text, as no abstract was in the export.
 
 ### 47. Prediction of 1-Year Activity in Systemic Lupus Erythematosus: Hierarchical Machine Learning Approach
 
@@ -393,7 +393,7 @@ Describes PCMS-4X, a women-centred, explainable smart-toilet consumer electronic
 
 ### 56. Predicting Rheumatoid Arthritis Flares Using Wearable Device Data: Deep Learning Study
 
-`R1300` · 2026 · RA · data: W · n: 49 · result: NR · cited in paper: no  
+`R1300` · 2026 · RA · data: W · n: 49 · result: AUROC 0.95 (7 days) · cited in paper: yes  
 Journal of Medical Internet Research · [10.2196/95089](https://doi.org/10.2196/95089)
 
 Prospective cohort of 49 rheumatoid arthritis patients with 5,624 days of Apple Watch, Fitbit or Oura data linked to patient-reported outcomes and CRP. Deep-learning models outperformed classical ones; seven days ahead, transformers reached ROC-AUCs of 0.95 for symptomatic and inflammatory flares, using a time-ordered within-participant split.
@@ -407,7 +407,7 @@ Proposes a k-nearest-neighbours model to predict rheumatoid arthritis severity f
 
 ### 58. Predicting ankylosing spondylitis disease activity via patient-reported outcome measures: Building prediction models based on machine learning
 
-`R1302` · 2026 · RA · data: SR · n: 389 · result: AUROC 0.930 · cited in paper: yes  
+`R1302` · 2026 · axSpA · data: SR · n: 389 · result: AUROC 0.930 · cited in paper: yes  
 Plos One · [10.1371/journal.pone.0353486](https://doi.org/10.1371/journal.pone.0353486)
 
 Registry study of 389 patients with ankylosing spondylitis (axial spondyloarthritis) from a Chinese registry, predicting ASDAS-CRP disease activity from patient-reported and clinician-recorded measures. Of ten feature-selection and classifier combinations, FSOR with a support vector machine performed best (AUROC 0.930 in validation).
