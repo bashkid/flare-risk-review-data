@@ -4,11 +4,12 @@
  "ieee": 47,
  "duplicates": 130,
  "screened": 1396,
- "excluded": 1273,
- "included": 123,
+ "excluded": 1283,
+ "included": 113,
  "excluded_by_reason": {
   "E1": 259,
   "E10": 105,
+  "E11": 10,
   "E2": 430,
   "E3": 143,
   "E4": 87,
@@ -19,28 +20,27 @@
   "E9": 1
  },
  "included_by_category": {
-  "D": 16,
-  "M": 46,
-  "P": 61
+  "D": 15,
+  "M": 43,
+  "P": 55
  },
  "reviews_kept_as_background": 105,
  "included_by_source": {
-  "Scopus": 113,
-  "IEEE Xplore+Scopus": 7,
-  "IEEE Xplore": 3
+  "Scopus": 106,
+  "IEEE Xplore+Scopus": 7
  },
  "included_by_year": {
   "2016": 2,
   "2017": 4,
-  "2018": 7,
-  "2019": 7,
+  "2018": 6,
+  "2019": 6,
   "2020": 5,
   "2021": 9,
-  "2022": 20,
+  "2022": 16,
   "2023": 11,
   "2024": 16,
   "2025": 15,
-  "2026": 27
+  "2026": 23
  },
  "abstract_available": 1134
 }
